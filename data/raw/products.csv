@@ -1,0 +1,251 @@
+product_id,sku,category,brand,list_price,unit_cost,launch_date,is_seasonal
+1,Outdoor-0001,Outdoor,Peakform,48.14,30.1,2025-07-01,False
+2,Fitness-0002,Fitness,Peakform,67.17,40.88,2025-12-13,False
+3,Fitness-0003,Fitness,Northline,192.47,106.95,2025-04-23,False
+4,Apparel-0004,Apparel,Evertrail,23.11,13.92,2025-10-12,False
+5,Fitness-0005,Fitness,Cedar Goods,97.36,69.54,2025-06-20,False
+6,Beauty-0006,Beauty,Juniper Co.,14.13,8.04,2025-05-28,False
+7,Home-0007,Home & Kitchen,Cedar Goods,33.29,22.17,2026-02-15,False
+8,Home-0008,Home & Kitchen,Maple & Main,79.06,59.18,2025-04-25,False
+9,Home-0009,Home & Kitchen,Peakform,27.73,18.64,2026-01-20,False
+10,Fitness-0010,Fitness,Northline,94.1,46.58,2025-03-25,False
+11,Home-0011,Home & Kitchen,Harbour,98.64,58.99,2025-08-23,False
+12,Fitness-0012,Fitness,Northline,338.55,178.45,2025-01-30,True
+13,Electronics-0013,Electronics,Evertrail,342.18,214.91,2025-08-02,False
+14,Beauty-0014,Beauty,Northline,90.48,65.2,2025-05-07,False
+15,Office-0015,Office,Harbour,7.98,4.97,2025-09-11,False
+16,Beauty-0016,Beauty,Maple & Main,30.96,22.1,2025-10-31,False
+17,Electronics-0017,Electronics,Juniper Co.,292.97,197.21,2025-08-24,False
+18,Outdoor-0018,Outdoor,Cedar Goods,107.54,79.44,2025-03-27,False
+19,Home-0019,Home & Kitchen,Brightwell,28.18,20.2,2026-01-08,False
+20,Home-0020,Home & Kitchen,Brightwell,65.45,35.13,2025-07-28,False
+21,Outdoor-0021,Outdoor,Juniper Co.,180.26,131.82,2025-02-24,False
+22,Home-0022,Home & Kitchen,Evertrail,32.14,17.52,2025-03-09,False
+23,Outdoor-0023,Outdoor,Maple & Main,287.11,126.34,2025-03-13,False
+24,Fitness-0024,Fitness,Evertrail,17.47,10.17,2025-03-05,False
+25,Home-0025,Home & Kitchen,Juniper Co.,44.78,25.06,2025-04-26,False
+26,Beauty-0026,Beauty,Maple & Main,86.84,38.96,2026-03-05,False
+27,Apparel-0027,Apparel,Harbour,73.04,40.44,2025-07-04,False
+28,Beauty-0028,Beauty,Evertrail,14.41,10.13,2025-09-01,False
+29,Home-0029,Home & Kitchen,Northline,30.21,22.19,2025-05-20,False
+30,Home-0030,Home & Kitchen,Maple & Main,254.62,177.6,2025-02-05,False
+31,Fitness-0031,Fitness,Harbour,117.74,58.24,2025-11-15,False
+32,Electronics-0032,Electronics,Brightwell,286.2,263.3,2025-05-02,False
+33,Beauty-0033,Beauty,Cedar Goods,27.06,14.46,2026-02-16,True
+34,Home-0034,Home & Kitchen,Cedar Goods,63.48,28.05,2026-02-19,False
+35,Pet-0035,Pet Supplies,Juniper Co.,87.59,68.72,2026-01-05,False
+36,Office-0036,Office,Juniper Co.,22.8,13.46,2025-02-07,False
+37,Office-0037,Office,Evertrail,26.53,12.71,2025-12-06,False
+38,Electronics-0038,Electronics,Evertrail,166.42,109.59,2025-04-17,False
+39,Electronics-0039,Electronics,Cedar Goods,227.23,157.39,2025-11-03,False
+40,Apparel-0040,Apparel,Maple & Main,31.95,21.82,2025-08-30,False
+41,Beauty-0041,Beauty,Juniper Co.,23.82,14.96,2026-01-24,False
+42,Apparel-0042,Apparel,Maple & Main,15.3,9.55,2026-03-21,False
+43,Apparel-0043,Apparel,Juniper Co.,32.95,22.14,2025-12-23,False
+44,Home-0044,Home & Kitchen,Cedar Goods,142.64,73.77,2025-09-18,True
+45,Electronics-0045,electronics ,Harbour,396.69,241.32,2025-10-15,False
+46,Outdoor-0046,Outdoor,Cedar Goods,18.73,8.09,2026-04-11,False
+47,Apparel-0047,Apparel,Brightwell,135.45,58.94,2025-10-31,False
+48,Home-0048,Home & Kitchen,Brightwell,60.3,32.72,2025-06-27,True
+49,Home-0049,Home & Kitchen,Maple & Main,207.27,122.61,2025-08-07,False
+50,Fitness-0050,Fitness,Evertrail,47.07,30.05,2025-06-01,False
+51,Electronics-0051,Electronics,Juniper Co.,391.59,233.64,2025-12-08,False
+52,Electronics-0052,Electronics,Juniper Co.,173.13,157.38,2025-12-04,False
+53,Beauty-0053,Beauty,Peakform,91.24,53.78,2025-01-11,False
+54,Outdoor-0054,Outdoor,Cedar Goods,23.14,12.66,2025-03-29,False
+55,Apparel-0055,Apparel,Juniper Co.,92.65,51.52,2025-09-04,False
+56,Electronics-0056,Electronics,Evertrail,93.64,85.42,2026-04-15,True
+57,Home-0057,Home & Kitchen,Brightwell,46.04,21.15,2026-02-28,False
+58,Fitness-0058,Fitness,Maple & Main,42.68,25.88,2025-12-17,False
+59,Beauty-0059,Beauty,Juniper Co.,90.44,61.54,2025-12-29,False
+60,Electronics-0060,Electronics,Juniper Co.,233.07,186.69,2026-02-15,False
+61,Outdoor-0061,Outdoor,Evertrail,166.34,124.2,2026-03-30,False
+62,Electronics-0062,Electronics,Peakform,202.5,145.2,2025-08-21,False
+63,Apparel-0063,Apparel,Harbour,190.14,120.4,2025-06-25,False
+64,Apparel-0064,Apparel,Harbour,86.95,61.44,2026-01-20,False
+65,Fitness-0065,Fitness,Harbour,86.27,47.76,2025-06-25,False
+66,Outdoor-0066,Outdoor,Northline,278.53,171.05,2026-04-03,False
+67,Apparel-0067,Apparel,Peakform,24.6,14.38,2025-03-25,False
+68,Home-0068,Home & Kitchen,Cedar Goods,62.82,34.42,2025-01-26,False
+69,Electronics-0069,Electronics,Northline,160.43,128.36,2026-03-26,False
+70,Electronics-0070,Electronics,Juniper Co.,447.04,356.3,2026-02-11,False
+71,Pet-0071,Pet Supplies,Peakform,31.86,22.69,2026-03-04,False
+72,Pet-0072,Pet Supplies,Juniper Co.,-12.5,28.16,2026-02-21,False
+73,Outdoor-0073,Outdoor,Cedar Goods,29.38,19.08,2025-10-13,False
+74,Apparel-0074,Apparel,Evertrail,38.93,22.81,2026-02-22,False
+75,Outdoor-0075,Outdoor,Evertrail,223.99,142.46,2025-09-22,True
+76,Outdoor-0076,Outdoor,Northline,352.31,226.45,2026-03-15,False
+77,Beauty-0077,Beauty,Harbour,25.52,12.27,2025-03-18,False
+78,Apparel-0078,Apparel,Brightwell,16.76,10.17,2025-01-28,False
+79,Outdoor-0079,Outdoor,Cedar Goods,48.42,26.83,2025-01-22,False
+80,Apparel-0080,Apparel,Evertrail,107.18,59.47,2025-07-24,False
+81,Beauty-0081,Beauty,Evertrail,23.1,14.89,2025-02-19,False
+82,Pet-0082,Pet Supplies,Peakform,12.94,8.98,2026-04-14,False
+83,Home-0083,Home & Kitchen,Evertrail,34.8,24.41,2025-02-25,False
+84,Home-0084,Home & Kitchen,Juniper Co.,36.44,24.03,2025-09-24,True
+85,Pet-0085,Pet Supplies,Cedar Goods,72.75,22.4,2026-04-03,False
+86,Fitness-0086,Fitness,Evertrail,16.8,11.15,2026-02-25,False
+87,Beauty-0087,Beauty,Brightwell,37.83,22.75,2025-01-18,False
+88,Apparel-0088,Apparel,Maple & Main,57.75,33.17,2025-06-14,False
+89,Outdoor-0089,Outdoor,Peakform,83.02,46.71,2025-12-20,False
+90,Outdoor-0090,Outdoor,Peakform,80.65,53.7,2025-04-12,False
+91,Office-0091,Office,Harbour,85.13,43.9,2025-02-23,False
+92,Home-0092,Home & Kitchen,Evertrail,247.28,108.02,2025-05-19,False
+93,Fitness-0093,Fitness,Harbour,103.83,55.65,2025-11-24,False
+94,Home-0094,Home & Kitchen,Brightwell,110.96,55.45,2026-03-09,False
+95,Office-0095,Office,Peakform,22.41,14.84,2025-03-09,False
+96,Beauty-0096,Beauty,Juniper Co.,22.48,10.5,2026-03-29,False
+97,Fitness-0097,Fitness,Peakform,53.79,35.41,2025-10-19,False
+98,Home-0098,Home & Kitchen,Evertrail,254.4,169.19,2025-06-04,True
+99,Beauty-0099,Beauty,Northline,69.31,30.49,2025-07-04,False
+100,Outdoor-0100,Outdoor,Cedar Goods,184.24,104.4,2025-08-29,False
+101,Apparel-0101,Apparel,Northline,44.69,27.76,2025-11-22,False
+102,Electronics-0102,Electronics,Evertrail,141.67,110.78,2026-01-16,False
+103,Apparel-0103,Apparel,Cedar Goods,121.51,73.79,2025-04-16,False
+104,Home-0104,Home & Kitchen,Peakform,86.25,52.79,2025-09-16,False
+105,Fitness-0105,Fitness,Brightwell,257.12,137.46,2025-10-11,False
+106,Outdoor-0106,Outdoor,Juniper Co.,58.21,44.58,2025-07-27,False
+107,Beauty-0107,Beauty,Peakform,79.82,46.75,2025-06-26,False
+108,Electronics-0108,Electronics,Maple & Main,340.93,275.09,2025-10-31,False
+109,Electronics-0109,Electronics,Juniper Co.,264.12,195.85,2025-02-11,False
+110,Electronics-0110,Electronics,Peakform,39.56,34.85,2026-02-14,False
+111,Pet-0111,Pet Supplies,Brightwell,137.34,86.06,2026-01-17,False
+112,Electronics-0112,Electronics,Brightwell,53.69,45.77,2025-02-24,False
+113,Electronics-0113,Electronics,Harbour,72.06,59.64,2025-11-11,False
+114,Electronics-0114,Electronics,Juniper Co.,260.13,199.92,2025-03-24,False
+115,Pet-0115,Pet Supplies,Brightwell,93.59,39.58,2025-09-09,False
+116,Electronics-0116,Electronics,Northline,246.21,225.11,2025-05-04,False
+117,Outdoor-0117,Outdoor,Harbour,30.67,16.6,2025-12-25,True
+118,Outdoor-0118,Outdoor,Cedar Goods,28.47,18.2,2025-10-09,False
+119,Apparel-0119,Apparel,Brightwell,29.73,21.05,2025-03-15,False
+120,Electronics-0120,Electronics,Evertrail,425.22,391.2,2025-03-24,False
+121,Office-0121,Office,Cedar Goods,8.33,4.92,2025-08-16,False
+122,Pet-0122,Pet Supplies,Juniper Co.,18.99,8.6,2025-03-28,False
+123,Beauty-0123,Beauty,Evertrail,39.28,21.93,2025-10-06,False
+124,Beauty-0124,Beauty,Evertrail,63.46,36.24,2026-03-07,True
+125,Apparel-0125,Apparel,Harbour,156.49,76.95,2025-11-06,False
+126,Home-0126,Home & Kitchen,Juniper Co.,18.14,14.21,2026-01-07,False
+127,Apparel-0127,Apparel,Peakform,39.82,28.54,2026-04-04,False
+128,Pet-0128,Pet Supplies,Northline,18.84,10.53,2025-06-05,False
+129,Fitness-0129,Fitness,Cedar Goods,17.5,11.89,2025-10-21,False
+130,Apparel-0130,Apparel,Cedar Goods,13.24,7.83,2025-03-25,False
+131,Apparel-0131,Apparel,Brightwell,111.25,55.68,2025-09-24,False
+132,Apparel-0132,Apparel,Evertrail,45.45,21.79,2026-04-14,True
+133,Pet-0133,Pet Supplies,Evertrail,20.83,12.77,2025-12-31,False
+134,Home-0134,Home & Kitchen,Northline,98.68,59.47,2025-02-23,False
+135,Beauty-0135,Beauty,Brightwell,8.66,5.1,2025-11-03,False
+136,Home-0136,Home & Kitchen,Peakform,92.22,72.89,2025-11-27,False
+137,Beauty-0137,Beauty,Northline,23.88,13.62,2025-08-13,False
+138,Home-0138,Home & Kitchen,Cedar Goods,35.14,14.43,2025-10-26,False
+139,Beauty-0139,Beauty,Harbour,21.42,13.88,2026-02-14,False
+140,Electronics-0140,Electronics,Evertrail,25.55,20.53,2025-04-16,True
+141,Outdoor-0141,Outdoor,Cedar Goods,322.19,143.25,2025-02-04,False
+142,Home-0142,Home & Kitchen,Peakform,151.88,90.0,2026-03-06,False
+143,Beauty-0143,Beauty,Juniper Co.,34.91,13.64,2025-03-26,False
+144,Beauty-0144,Beauty,Juniper Co.,58.23,26.41,2026-01-26,False
+145,Electronics-0145,Electronics,Evertrail,237.98,218.94,2025-01-15,False
+146,Office-0146,Office,Northline,77.56,36.52,2025-12-04,False
+147,Home-0147,Home & Kitchen,Evertrail,83.81,45.53,2025-05-25,False
+148,Beauty-0148,Beauty,Northline,67.85,42.28,2026-01-23,False
+149,Electronics-0149,Electronics,Juniper Co.,26.67,24.54,2026-01-29,False
+150,Home-0150,Home & Kitchen,Peakform,200.05,93.06,2025-04-06,False
+151,Apparel-0151,Apparel,Maple & Main,34.18,20.78,2025-03-26,False
+152,Outdoor-0152,Outdoor,Peakform,97.29,49.74,2025-07-22,False
+153,Beauty-0153,Beauty,Juniper Co.,95.17,48.92,2025-12-27,False
+154,Outdoor-0154,Outdoor,Juniper Co.,399.73,255.87,2025-10-27,False
+155,Pet-0155,Pet Supplies,Brightwell,15.62,7.77,2025-04-14,False
+156,Beauty-0156,Beauty,Northline,11.4,4.29,2025-12-13,False
+157,Beauty-0157,Beauty,Peakform,138.71,77.55,2025-09-24,False
+158,Beauty-0158,Beauty,Maple & Main,9.92,6.06,2026-03-05,False
+159,Home-0159,Home & Kitchen,Harbour,99.57,56.57,2025-02-17,False
+160,Outdoor-0160,Outdoor,Harbour,30.56,14.98,2025-06-21,False
+161,Beauty-0161,Beauty,Juniper Co.,49.34,30.88,2025-06-12,False
+162,Office-0162,Office,Cedar Goods,24.22,16.53,2025-10-29,False
+163,Apparel-0163,Apparel,Harbour,199.7,114.35,2025-08-20,False
+164,Home-0164,Home & Kitchen,Maple & Main,20.39,14.41,2025-01-27,False
+165,Home-0165,Home & Kitchen,Peakform,61.16,27.65,2026-04-15,False
+166,Home-0166,Home & Kitchen,Evertrail,220.64,102.35,2026-02-06,False
+167,Electronics-0167,Electronics,Peakform,111.63,93.18,2025-09-22,False
+168,Outdoor-0168,Outdoor,Brightwell,45.01,20.36,2025-01-22,False
+169,Home-0169,Home & Kitchen,Juniper Co.,128.71,78.16,2026-03-09,False
+170,Beauty-0170,Beauty,Peakform,8.93,4.94,2025-09-11,False
+171,Outdoor-0171,Outdoor,Juniper Co.,34.91,16.53,2025-10-27,False
+172,Beauty-0172,Beauty,Northline,17.0,11.33,2025-01-31,False
+173,Fitness-0173,Fitness,Harbour,23.06,13.5,2025-10-28,True
+174,Electronics-0174,Electronics,Cedar Goods,44.53,32.59,2026-02-17,False
+175,Electronics-0175,Electronics,Cedar Goods,149.9,126.23,2025-02-03,False
+176,Home-0176,Home & Kitchen,Maple & Main,19.4,12.51,2025-03-23,False
+177,Home-0177,Home & Kitchen,Northline,19.78,12.61,2025-12-30,False
+178,Fitness-0178,Fitness,Maple & Main,56.53,31.01,2026-01-17,False
+179,Fitness-0179,Fitness,Maple & Main,28.02,17.22,2025-07-06,False
+180,Electronics-0180,Electronics,Harbour,326.4,226.38,2025-10-14,False
+181,Beauty-0181,Beauty,Brightwell,11.23,5.99,2025-08-14,True
+182,Electronics-0182,Electronics,Brightwell,109.61,100.84,2025-09-23,True
+183,Beauty-0183,Beauty,Peakform,14.8,8.02,2025-11-23,False
+184,Electronics-0184,Electronics,Maple & Main,26.57,19.73,2026-01-27,False
+185,Apparel-0185,Apparel,Harbour,154.14,67.27,2026-03-22,False
+186,Fitness-0186,Fitness,Maple & Main,137.83,71.14,2025-07-31,False
+187,Electronics-0187,Electronics,Evertrail,40.54,34.33,2025-11-19,False
+188,Outdoor-0188,Outdoor,Harbour,27.35,16.93,2025-01-12,False
+189,Fitness-0189,Fitness,Maple & Main,21.34,10.34,2025-01-24,False
+190,Apparel-0190,Apparel,Cedar Goods,14.85,8.0,2025-01-07,False
+191,Home-0191,Home & Kitchen,Juniper Co.,19.95,8.2,2025-04-07,False
+192,Apparel-0192,Apparel,Northline,113.47,70.3,2025-06-12,False
+193,Electronics-0193,Electronics,Peakform,36.1,29.76,2025-09-20,False
+194,Pet-0194,Pet Supplies,Maple & Main,35.38,19.14,2026-02-27,False
+195,Pet-0195,Pet Supplies,Juniper Co.,13.51,8.42,2025-07-28,False
+196,Apparel-0196,Apparel,Evertrail,148.72,80.07,2025-01-11,False
+197,Fitness-0197,Fitness,Juniper Co.,266.89,171.45,2026-04-02,False
+198,Outdoor-0198,Outdoor,Harbour,44.79,25.16,2025-01-02,False
+199,Pet-0199,Pet Supplies,Evertrail,38.37,18.15,2025-09-22,False
+200,Electronics-0200,Electronics,Maple & Main,191.94,134.06,2025-06-11,False
+201,Electronics-0201,Electronics,Peakform,304.58,247.78,2026-02-24,False
+202,Fitness-0202,Fitness,Brightwell,42.56,26.19,2025-04-14,False
+203,Apparel-0203,Apparel,Evertrail,209.59,156.53,2025-06-05,False
+204,Pet-0204,Pet Supplies,Maple & Main,20.03,11.46,2025-07-05,False
+205,Office-0205,Office,Peakform,18.89,12.97,2025-06-09,False
+206,Electronics-0206,Electronics,Cedar Goods,383.81,287.46,2025-08-11,False
+207,Apparel-0207,Apparel,Evertrail,88.8,46.45,2025-04-12,False
+208,Home-0208,Home & Kitchen,Juniper Co.,68.05,48.37,2025-05-25,False
+209,Electronics-0209,Electronics,Harbour,98.5,65.22,2025-10-14,False
+210,Electronics-0210,Electronics,Juniper Co.,435.16,297.57,2025-02-20,False
+211,Fitness-0211,Fitness,Harbour,225.96,143.22,2025-08-03,False
+212,Office-0212,Office,Cedar Goods,54.86,34.25,2025-09-26,False
+213,Electronics-0213,Electronics,Evertrail,384.71,229.97,2025-05-12,False
+214,Beauty-0214,Beauty,Cedar Goods,22.09,11.04,2026-03-03,True
+215,Beauty-0215,Beauty,Cedar Goods,30.88,17.36,2025-08-06,False
+216,Home-0216,Home & Kitchen,Harbour,53.43,42.0,2025-01-13,False
+217,Home-0217,Home & Kitchen,Evertrail,98.52,47.21,2025-02-27,True
+218,Fitness-0218,Fitness,Harbour,43.67,21.64,2025-04-06,False
+219,Beauty-0219,Beauty,Northline,9.61,7.24,2025-04-11,False
+220,Electronics-0220,Electronics,Brightwell,26.53,20.67,2025-09-30,False
+221,Beauty-0221,Beauty,Juniper Co.,9.33,5.44,2025-05-25,True
+222,Fitness-0222,Fitness,Evertrail,84.69,55.38,2026-02-09,False
+223,Apparel-0223,Apparel,Cedar Goods,27.0,16.02,2026-04-11,False
+224,Beauty-0224,Beauty,Brightwell,26.27,13.82,2025-01-01,False
+225,Office-0225,Office,Juniper Co.,6.86,3.37,2025-03-10,False
+226,Apparel-0226,Apparel,Juniper Co.,45.77,26.29,2025-10-06,False
+227,Office-0227,Office,Maple & Main,49.22,21.83,2026-04-05,False
+228,Outdoor-0228,Outdoor,Northline,355.44,186.04,2025-08-11,False
+229,Home-0229,Home & Kitchen,Peakform,59.69,26.68,2025-10-29,False
+230,Office-0230,Office,Brightwell,26.04,16.59,2025-04-09,False
+231,Electronics-0231,Electronics,Cedar Goods,114.55,82.38,2025-11-28,False
+232,Outdoor-0232,Outdoor,Maple & Main,18.58,13.99,2025-04-03,False
+233,Outdoor-0233,Outdoor,Juniper Co.,121.13,64.28,2025-10-18,False
+234,Pet-0234,Pet Supplies,Maple & Main,10.04,6.53,2025-04-12,True
+235,Apparel-0235,Apparel,Peakform,20.0,10.97,2025-05-14,False
+236,Home-0236,Home & Kitchen,Juniper Co.,248.93,139.58,2025-04-12,True
+237,Beauty-0237,Beauty,Northline,11.99,6.63,2025-08-29,False
+238,Apparel-0238,Apparel,Juniper Co.,36.5,28.95,2026-02-15,True
+239,Outdoor-0239,Outdoor,Harbour,209.18,128.52,2025-04-29,True
+240,Beauty-0240,Beauty,Peakform,8.38,3.52,2025-12-10,False
+241,Office-0241,Office,Juniper Co.,11.91,7.93,2025-06-24,False
+242,Pet-0242,Pet Supplies,Juniper Co.,36.66,19.71,2026-03-08,False
+243,Beauty-0243,Beauty,Maple & Main,89.44,46.39,2025-01-24,False
+244,Pet-0244,Pet Supplies,Brightwell,34.72,21.47,2025-12-28,False
+245,Home-0245,Home & Kitchen,Evertrail,109.89,66.28,2025-08-30,False
+246,Apparel-0246,Apparel,Evertrail,195.23,143.2,2025-08-02,False
+247,Apparel-0247,Apparel,Evertrail,131.42,64.45,2025-06-08,False
+248,Pet-0248,Pet Supplies,Evertrail,86.19,42.31,2025-03-30,False
+249,Beauty-0249,Beauty,Evertrail,67.57,42.12,2025-07-26,False
+250,Electronics-0250,Electronics,Northline,88.44,71.38,2025-10-25,False
