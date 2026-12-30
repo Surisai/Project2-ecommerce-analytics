@@ -1,8 +1,21 @@
-# Canadian E-commerce Revenue & Customer Behavior Analytics
+# Where Does the Profit Go? E-commerce Profit Dashboard
 
-> **Portfolio project | Synthetic data | PostgreSQL + Python**
+**A Canadian online store sells $2.05M at full price but keeps only $449K in gross profit. This project shows where the rest goes.**
 
-An end-to-end analytics project investigating sales performance, customer repeat behavior, product profitability, returns, and delivery reliability for a fictional Canadian online retailer.
+*Portfolio project · Synthetic data · Tableau, PostgreSQL and Python*
+
+**[Open the interactive Tableau dashboard](https://public.tableau.com/views/WhereDoestheProfitGo/Dashboard)**
+
+[![Tableau dashboard preview](https://public.tableau.com/thumb/views/WhereDoestheProfitGo/Dashboard)](https://public.tableau.com/views/WhereDoestheProfitGo/Dashboard)
+
+## Key findings
+
+| Finding | Evidence |
+|---|---|
+| **Big discounts lose money** | Margin falls from 32.1% with no discount to -2.6% at 30% off or more |
+| **The top seller is the least profitable per dollar** | Electronics leads net revenue ($528K) with only an 11.2% margin. Home & Kitchen earns more than twice the profit |
+| **Late deliveries are worst in three Atlantic provinces** | 38% arrive on time in NS, NL and PEI, compared with 57% elsewhere |
+| **Refunds are a real cost** | Refunds take $135K, and Apparel has the highest return rate (12.8% of item lines) |
 
 ## Business problem
 
@@ -44,7 +57,7 @@ Counts can vary if you change the seed or generation parameters. The current row
 ## Repository structure
 
 ```text
-ecommerce-analytics/
+Project2-ecommerce-analytics/
 ├── data/raw/                  # generated source CSVs
 ├── sql/
 │   ├── 01_create_raw_tables.sql
@@ -66,6 +79,7 @@ ecommerce-analytics/
 
 ## Tools
 
+- Tableau Public — interactive dashboard.
 - PostgreSQL 15+ — relational modeling, data quality checks, transformations, analytical views, and business queries.
 - Python — pandas and NumPy for data preparation; Matplotlib for exploratory charts.
 - Git / GitHub — version control and project documentation.
@@ -76,7 +90,7 @@ ecommerce-analytics/
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate       # Windows: .venv\\Scripts\\activate
+source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
@@ -104,7 +118,7 @@ createdb ecommerce_analytics
 psql ecommerce_analytics -f sql/01_create_raw_tables.sql
 ```
 
-Run the seven `\\copy` statements shown at the bottom of `sql/01_create_raw_tables.sql` from the repository root in `psql`, then execute:
+Run the seven `\copy` statements shown at the bottom of `sql/01_create_raw_tables.sql` from the repository root in `psql`, then execute:
 
 ```bash
 psql ecommerce_analytics -f sql/02_data_quality_checks.sql
@@ -172,11 +186,11 @@ These are descriptive results from synthetic data, not claims about the real Can
 
 ## Business recommendations
 
-1. **Protect margin during promotions.** Compare incremental order and contribution lift across discount bands before expanding blanket discounts.
-2. **Improve category-level merchandising.** Track profit alongside revenue and consider category-specific promotion strategy.
-3. **Investigate Apparel returns.** Review return reasons, product descriptions, size guidance, and item-level return concentration.
-4. **Prioritize delivery reliability.** Segment late shipments by shipping method and province; review promise-date accuracy and carrier performance.
-5. **Build lifecycle retention reporting.** Monitor new-customer cohorts over a longer observation window and distinguish repeat purchase from true customer retention.
+1. **Limit discounts of 30% or more.** They run at a -2.6% margin. Require approval for them, and test smaller offers first.
+2. **Review Electronics pricing and supplier costs.** It brings in the most revenue but keeps only 11.2% as gross profit, so small improvements matter.
+3. **Investigate Apparel returns.** It has the highest return rate (12.8% of item lines). Review size guidance, product descriptions and return reasons.
+4. **Fix delivery promises for NS, NL and PEI.** Only 38% of deliveries arrive on time. Set longer promise dates or review the carriers there. PEI has only 58 deliveries, so treat its figure with caution.
+5. **Track repeat customers over a longer period.** 18 months is too short to measure long-term retention.
 
 ## Limitations
 
@@ -190,7 +204,6 @@ These are descriptive results from synthetic data, not claims about the real Can
 ## Future improvements
 
 - Add a dbt project with tests and documented models.
-- Build a Power BI or Tableau executive dashboard.
 - Add customer-level RFM segmentation and more robust cohort retention.
 - Estimate shipping contribution after shipping revenue and fulfillment costs.
 - Add inventory stockouts and product availability to investigate lost sales.
