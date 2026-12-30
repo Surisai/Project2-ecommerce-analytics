@@ -1,0 +1,22 @@
+{
+  "orders_raw": 12000,
+  "customers_raw": 8000,
+  "products_raw": 250,
+  "order_items_raw": 23406,
+  "returns_raw": 1736,
+  "net_revenue_cad": 1749137.64,
+  "gross_profit_cad": 449365.87,
+  "gross_margin_pct": 25.69,
+  "completed_order_count": 11436,
+  "aov_cad": 152.96,
+  "repeat_customer_pct": 55.75,
+  "item_return_rate_pct": 7.8,
+  "on_time_shipments_pct": 55.83,
+  "monthly_revenue_first_cad": 61774.62,
+  "monthly_revenue_last_cad": 114516.81,
+  "monthly_revenue_peak_month": "2025-11-01",
+  "top_category_by_revenue": "Electronics",
+  "top_category_by_profit": "Home & Kitchen",
+  "highest_return_category": "Apparel",
+  "monthly_revenue_growth_pct": 85.38
+}
